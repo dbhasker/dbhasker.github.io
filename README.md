@@ -1,20 +1,17 @@
-# PULSE — GitHub Pages demo
+# PULSE — Business Intelligence Demo
 
-This is a static, interactive presentation prototype. All contact records and metrics are fictional.
+PULSE is a static, interactive frontend demo published at https://dbhasker.github.io/.
 
-## Publish to https://dbhasker.github.io/
+## Demo scope
 
-1. Download and unzip `pulse-github-pages.zip`.
-2. Open your GitHub repository named `dbhasker.github.io`.
-3. Back up the current site before changing its files.
-4. Upload `index.html` to the repository root (or replace the existing root `index.html` only if you intend PULSE to become the homepage).
-5. Commit the change to the branch configured for GitHub Pages (commonly `main`).
-6. In GitHub, open **Settings → Pages** and confirm Pages is enabled for that branch/root.
-7. Wait for deployment, then visit https://dbhasker.github.io/.
+- Dashboard, prospect list, activity timeline, campaigns, lead insights, and settings.
+- All names, companies, contact records, activity, and metrics are fictional sample data.
+- This is a frontend-only prototype. It does not connect to email, a CRM, or a live database, and it does not send or track real messages.
 
-## Important limitations
+## Deployment
 
-- This is frontend-only. It does not connect to Gmail, Outlook, a CRM, or a database.
-- The dashboard data is fictional demo data.
-- Real email tracking requires a backend, a database, a tracking domain, authenticated provider integration, event processing, unsubscribe/privacy controls, and deployment outside static GitHub Pages for server-side functions.
-- Do not present the demo metrics as actual company activity.
+The site is served from the root of the `main` branch using GitHub Pages.
+
+## Production requirements
+
+Real prospect data, email open/click tracking, mailbox integrations, authentication, and persistent records require a secure backend, database, provider integrations, and appropriate privacy and consent controls. A static GitHub Pages site alone cannot provide those server-side capabilities.
