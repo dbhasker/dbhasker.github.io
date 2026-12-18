@@ -1,163 +1,117 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>ASU ASCEND STRATODEVILS</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-    body {
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      background: #f4f4f4;
-      color: #333;
-      line-height: 1.6;
-    }
-    .container {
-      width: 90%;
-      max-width: 1000px;
-      margin: 20px auto;
-      background: #fff;
-      padding: 20px;
-      box-shadow: 0 0 10px rgba(0,0,0,0.1);
-      position: relative;
-    }
-    header {
-      display: grid;
-      grid-template-columns: auto 1fr auto;
-      align-items: center;
-      border-bottom: 2px solid #ddd;
-      padding: 10px 0;
-      margin-bottom: 20px;
-    }
-    header h1 {
-      text-align: center;
-      font-size: 2em;
-      color: #0073e6;
-      margin: 0;
-    }
-    header img {
-      height: 60px;
-      width: auto;
-    }
-    p {
-      margin-bottom: 20px;
-      text-align: center;
-    }
-    p a {
-      color: #0073e6;
-      text-decoration: none;
-    }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin-bottom: 20px;
-    }
-    th, td {
-      padding: 12px;
-      border: 1px solid #ddd;
-      text-align: center;
-    }
-    th {
-      background: #0073e6;
-      color: #fff;
-    }
-    tr:nth-child(even) {
-      background: #f9f9f9;
-    }
-    tr:hover {
-      background: #f1f1f1;
-    }
-    .semester {
-      text-align: left;
-      font-weight: bold;
-    }
-    footer {
-      position: relative;
-      text-align: center;
-      padding: 10px;
-      font-size: 0.9em;
-      color: #777;
-      border-top: 1px solid #ddd;
-      margin-top: 20px;
-    }
-    footer img {
-      position: absolute;
-      right: 10px;
-      bottom: 10px;
-      height: 60px;
-      width: auto;
-    }
-    /* Responsive adjustments */
-    @media (max-width: 600px) {
-      header {
-        grid-template-columns: 1fr;
-        text-align: center;
-      }
-      footer img {
-        position: static;
-        display: block;
-        margin: 10px auto 0;
-      }
-      th, td {
-        padding: 8px;
-      }
-    }
-  </style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PULSE | Business Intelligence</title>
+<style>
+:root{--bg:#f5f6f8;--panel:#fff;--ink:#18202d;--muted:#758092;--line:#e8ebf0;--wine:#8c1d40;--wine2:#a52b53;--green:#16845b;--soft:#f8edf1}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+button,input{font:inherit}.app{min-height:100vh;display:grid;grid-template-columns:245px 1fr}.side{background:#171c2b;color:#fff;padding:25px 17px;display:flex;flex-direction:column;gap:28px}.brand{display:flex;align-items:center;gap:11px;padding:0 8px}.mark{width:39px;height:39px;border-radius:12px;background:var(--wine);display:grid;place-items:center;font-size:20px}.brand b{font-size:18px;letter-spacing:2px}.brand small{display:block;color:#aeb7c7;font-size:10px;letter-spacing:1.2px}.navlabel{color:#7e899d;font-size:10px;letter-spacing:1.4px;padding:0 12px;margin:8px 0}.nav button{width:100%;border:0;background:transparent;color:#c7ced9;padding:11px 12px;border-radius:9px;text-align:left;display:flex;gap:12px;align-items:center;cursor:pointer;margin:3px 0}.nav button.active,.nav button:hover{background:#30364a;color:white}.nav .ico{width:18px;text-align:center}.sidefoot{margin-top:auto;border-top:1px solid #343b4d;padding:17px 9px;color:#aeb7c7;font-size:12px}.main{min-width:0}.top{height:72px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 34px}.crumb{color:var(--muted)}.user{display:flex;align-items:center;gap:10px}.avatar{width:34px;height:34px;border-radius:50%;background:#f1dce4;color:var(--wine);display:grid;place-items:center;font-weight:700}.content{max-width:1440px;margin:auto;padding:30px 34px 50px}.heading{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;margin-bottom:24px}.heading h1{font-size:25px;margin:0 0 5px;letter-spacing:-.5px}.sub{color:var(--muted)}.btn{border:1px solid var(--line);background:#fff;border-radius:8px;padding:9px 13px;cursor:pointer;color:var(--ink)}.btn.primary{background:var(--wine);color:#fff;border-color:var(--wine)}.btn:hover{filter:brightness(.97)}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-bottom:22px}.card,.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px}.metric{padding:18px}.metrichead{display:flex;justify-content:space-between;color:var(--muted);font-size:12px}.metric strong{display:block;font-size:28px;margin:8px 0 3px;letter-spacing:-.8px}.up{color:var(--green);font-size:11px}.layout{display:grid;grid-template-columns:1.3fr .9fr;gap:16px}.panel{padding:20px;margin-bottom:16px}.panel h3{font-size:15px;margin:0}.panelhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.funnelrow{display:grid;grid-template-columns:100px 1fr 42px;gap:12px;align-items:center;margin:15px 0;color:#4c5666;font-size:12px}.track{height:8px;border-radius:20px;background:#f0f1f4;overflow:hidden}.fill{height:100%;background:var(--wine);border-radius:20px}.activity{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.activity:last-child{border:0}.eventicon{width:34px;height:34px;border-radius:50%;background:#f5edf0;color:var(--wine);display:grid;place-items:center;flex:none}.activity b{font-size:12px}.activity p{margin:2px 0;color:var(--muted);font-size:11px}.activity time{margin-left:auto;color:var(--muted);font-size:11px;white-space:nowrap}.tablewrap{overflow:auto}.toolbar{display:flex;gap:10px;margin-bottom:15px}.search{border:1px solid var(--line);background:#fff;border-radius:8px;padding:10px 12px;min-width:240px;outline-color:var(--wine)}table{width:100%;border-collapse:collapse;white-space:nowrap}th{text-align:left;color:var(--muted);font-size:11px;font-weight:600;background:#fafbfc}td,th{padding:13px 12px;border-bottom:1px solid var(--line)}td{font-size:12px}tbody tr{cursor:pointer}tbody tr:hover{background:#fcf8fa}.person{font-weight:650}.secondary{color:var(--muted);font-size:11px}.pill{display:inline-block;padding:4px 8px;border-radius:20px;background:#f1f2f5;color:#626d7d;font-size:10px}.pill.green{background:#e8f5ef;color:#16764f}.pill.pink{background:#f8eaf0;color:var(--wine)}.score{font-weight:700;color:var(--green)}.hidden{display:none!important}.detailgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.detailstat{background:#f8f9fb;padding:14px;border-radius:9px}.detailstat strong{font-size:22px;display:block}.timeline{border-left:2px solid #ead9e0;margin:20px 0 0 9px;padding-left:19px}.tlitem{position:relative;padding:0 0 20px}.tlitem:before{content:"";position:absolute;left:-25px;top:4px;width:9px;height:9px;background:var(--wine);border-radius:50%;box-shadow:0 0 0 4px #f7edf1}.notice{background:#fff8e8;border:1px solid #f1e1b8;color:#79602a;padding:12px 14px;border-radius:9px;font-size:12px;margin-top:16px}.empty{color:var(--muted);padding:30px;text-align:center}
+@media(max-width:900px){.app{grid-template-columns:75px 1fr}.side{padding:20px 9px}.brand{padding:0;justify-content:center}.brand div:last-child,.navlabel,.nav button span:not(.ico),.sidefoot{display:none}.nav button{justify-content:center}.cards{grid-template-columns:repeat(2,1fr)}.layout{grid-template-columns:1fr}.top{padding:0 18px}.content{padding:23px 18px}}
+@media(max-width:560px){.app{display:block}.side{height:auto;padding:10px;display:block}.brand{display:none}.nav{display:flex;overflow:auto}.nav button{width:auto;min-width:50px;margin:0}.top{height:55px}.content{padding:18px 12px}.cards{gap:8px}.metric{padding:13px}.metric strong{font-size:23px}.heading{align-items:center}.heading h1{font-size:21px}.heading .btn{font-size:11px}.search{min-width:0;width:100%}}
+</style>
 </head>
 <body>
-  <div class="container">
-    <header>
-      <div class="header-left">
-        <img src="az space grant logo.jpg" alt="AZ Space Grant Logo">
-      </div>
-      <h1>ASU ASCEND STRATODEVILS</h1>
-      <div class="header-right">
-        <img src="nasa logo.png" alt="NASA Logo">
-      </div>
-    </header>
-
-    <p>ASU ASCEND website: <a href="https://asuascend.weebly.com/" target="_blank">https://asuascend.weebly.com/</a></p>
-    
-    <table>
-      <thead>
-        <tr>
-          <th>Semester</th>
-          <th>GitHub Repository</th>
-          <th>Documentation</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td class="semester">2025 Spring</td>
-          <td><a href="https://github.com/ASU-ASCEND/Spring-2025" target="_blank">GitHub</a></td>
-          <td><a href="https://asu-ascend.github.io/Spring-2025/" target="_blank">Documentation</a></td>
-        </tr>
-        <tr>
-          <td class="semester">2024 Fall</td>
-          <td><a href="https://github.com/ASU-ASCEND/Fall-2024" target="_blank">GitHub</a></td>
-          <td><a href="https://asu-ascend.github.io/Fall-2024/" target="_blank">Documentation</a></td>
-        </tr>
-        <tr>
-          <td class="semester">2024 Spring</td>
-          <td><a href="https://github.com/ASU-ASCEND/AcademicYear-2023-24" target="_blank">GitHub</a></td>
-          <td></td>
-        </tr>
-        <tr>
-          <td class="semester">2023 Fall</td>
-          <td><a href="https://github.com/ASU-ASCEND/AcademicYear-2023-24/tree/main/Fall2023" target="_blank">GitHub</a></td>
-          <td></td>
-        </tr>
-      </tbody>
-    </table>
-    
-    <footer>
-      <p>&copy; 2025 ASU ASCEND. All rights reserved.</p>
-      <img src="ASU-logo.png" alt="ASU Logo">
-    </footer>
-  </div>
-</body>
-</html>
+<div class="app">
+<aside class="side">
+ <div class="brand"><div class="mark">◉</div><div><b>PULSE</b><small>BUSINESS INTELLIGENCE</small></div></div>
+ <nav class="nav">
+  <div class="navlabel">WORKSPACE</div>
+  <button class="active" data-page="overview"><span class="ico">▦</span><span>Overview</span></button>
+  <button data-page="prospects"><span class="ico">♙</span><span>Prospects</span></button>
+  <button data-page="activity"><span class="ico">◷</span><span>Engagement activity</span></button>
+  <button data-page="campaigns"><span class="ico">✉</span><span>Campaigns</span></button>
+  <div class="navlabel">INTELLIGENCE</div>
+  <button data-page="insights"><span class="ico">⌁</span><span>Lead insights</span></button>
+  <button data-page="settings"><span class="ico">⚙</span><span>Settings</span></button>
+ </nav>
+ <div class="sidefoot">PULSE DEMO ENVIRONMENT<br>Sample data · Not connected to email</div>
+</aside>
+<main class="main">
+ <header class="top"><div class="crumb">Workspace&nbsp; / &nbsp;<b id="crumb">Overview</b></div><div class="user"><span class="secondary">Demo workspace</span><div class="avatar">D</div></div></header>
+ <div class="content">
+  <section id="overview" class="page">
+   <div class="heading"><div><h1>Good morning.</h1><div class="sub">Here's what's happening across your business development pipeline.</div></div><button class="btn" onclick="alert('Demo report: connect a data source to generate a live report.')">↧ Export report</button></div>
+   <div class="cards">
+    <div class="card metric"><div class="metrichead">Total prospects <span>♙</span></div><strong>1,284</strong><div class="up">↗ 12.4% <span class="secondary">vs previous period</span></div></div>
+    <div class="card metric"><div class="metrichead">Emails sent <span>✉</span></div><strong>846</strong><div class="up">↗ 18.2% <span class="secondary">vs previous period</span></div></div>
+    <div class="card metric"><div class="metrichead">Tracked clicks <span>↗</span></div><strong>193</strong><div class="up">↗ 9.1% <span class="secondary">vs previous period</span></div></div>
+    <div class="card metric"><div class="metrichead">Replies received <span>↩</span></div><strong>67</strong><div class="up">↗ 14.0% <span class="secondary">vs previous period</span></div></div>
+   </div>
+   <div class="layout">
+    <div class="panel"><div class="panelhead"><h3>Engagement funnel</h3><span class="pill">Last 30 days</span></div>
+     <div class="funnelrow"><span>Sent</span><div class="track"><div class="fill" style="width:100%"></div></div><b>846</b></div>
+     <div class="funnelrow"><span>Delivered</span><div class="track"><div class="fill" style="width:96%"></div></div><b>812</b></div>
+     <div class="funnelrow"><span>Opened*</span><div class="track"><div class="fill" style="width:50%"></div></div><b>426</b></div>
+     <div class="funnelrow"><span>Clicked</span><div class="track"><div class="fill" style="width:23%"></div></div><b>193</b></div>
+     <div class="funnelrow"><span>Replied</span><div class="track"><div class="fill" style="width:8%"></div></div><b>67</b></div>
+     <div class="secondary">Illustrative metrics. Opens may include automated privacy and security scanners.</div>
+    </div>
+    <div class="panel"><div class="panelhead"><h3>Recent engagement</h3><button class="btn" onclick="navigate('activity')">View all →</button></div>
+     <div class="activity"><div class="eventicon">↗</div><div><b>James Anderson</b><p>Clicked proposal document · Meridian Construction</p></div><time>10:19 AM</time></div>
+     <div class="activity"><div class="eventicon">↩</div><div><b>Sarah Mitchell</b><p>Replied to email · Summit Development</p></div><time>9:48 AM</time></div>
+     <div class="activity"><div class="eventicon">✉</div><div><b>Robert Williams</b><p>Email opened · Westbridge Group</p></div><time>Yesterday</time></div>
+     <div class="activity"><div class="eventicon">✓</div><div><b>Emily Carter</b><p>Email delivered · Atlas Infrastructure</p></div><time>Yesterday</time></div>
+    </div>
+   </div>
+   <div class="notice">ⓘ This is a presentation prototype populated with fictional sample records. No real contacts, email events, or company data are connected.</div>
+  </section>
+  <section id="prospects" class="page hidden">
+   <div class="heading"><div><h1>Prospect database</h1><div class="sub">Explore, qualify, and prioritize potential customers.</div></div><button class="btn primary" onclick="alert('Import is disabled in this static demo. A database and import service will be added in the production build.')">＋ Add prospects</button></div>
+   <div class="panel"><div class="toolbar"><input class="search" id="search" placeholder="Search name, company, title or location..." oninput="filterRows()"><span class="pill">5 sample records</span></div>
+   <div class="tablewrap"><table id="prospectTable"><thead><tr><th>CONTACT</th><th>COMPANY</th><th>ROLE</th><th>LOCATION</th><th>LEAD SCORE</th><th>STATUS</th></tr></thead><tbody>
+   <tr onclick="showPerson('James Anderson')"><td class="person">James Anderson<div class="secondary">j.anderson@meridian.example</div></td><td>Meridian Construction</td><td>VP of Operations</td><td>Phoenix, AZ</td><td class="score">96 / 100</td><td><span class="pill pink">Engaged</span></td></tr>
+   <tr onclick="showPerson('Sarah Mitchell')"><td class="person">Sarah Mitchell<div class="secondary">s.mitchell@summit.example</div></td><td>Summit Development</td><td>Director of Procurement</td><td>Denver, CO</td><td class="score">91 / 100</td><td><span class="pill green">Replied</span></td></tr>
+   <tr onclick="showPerson('Robert Williams')"><td class="person">Robert Williams<div class="secondary">r.williams@westbridge.example</div></td><td>Westbridge Group</td><td>Chief Financial Officer</td><td>Dallas, TX</td><td class="score">84 / 100</td><td><span class="pill">Opened</span></td></tr>
+   <tr onclick="showPerson('Emily Carter')"><td class="person">Emily Carter<div class="secondary">e.carter@atlas.example</div></td><td>Atlas Infrastructure</td><td>Project Director</td><td>Austin, TX</td><td class="score">73 / 100</td><td><span class="pill">Contacted</span></td></tr>
+   <tr onclick="showPerson('Michael Davis')"><td class="person">Michael Davis<div class="secondary">m.davis@pinnacle.example</div></td><td>Pinnacle Partners</td><td>Managing Director</td><td>Las Vegas, NV</td><td class="score">67 / 100</td><td><span class="pill">New</span></td></tr>
+   </tbody></table></div></div>
+   <div class="panel hidden" id="personDetail"><div class="panelhead"><h3 id="personName">Contact details</h3><button class="btn" onclick="document.getElementById('personDetail').classList.add('hidden')">Close</button></div><div id="personInfo"></div></div>
+  </section>
+  <section id="activity" class="page hidden">
+   <div class="heading"><div><h1>Engagement activity</h1><div class="sub">A unified timeline of prospect interactions.</div></div><span class="pill">Sample activity</span></div>
+   <div class="panel"><div class="panelhead"><h3>All activity</h3><span class="secondary">Latest events first</span></div>
+    <div class="activity"><div class="eventicon">↗</div><div><b>James Anderson · Meridian Construction</b><p>Clicked proposal document · Link: /proposal-overview</p></div><time>Today, 10:19 AM</time></div>
+    <div class="activity"><div class="eventicon">↩</div><div><b>Sarah Mitchell · Summit Development</b><p>Replied: “Interested in discussing this further.”</p></div><time>Today, 9:48 AM</time></div>
+    <div class="activity"><div class="eventicon">✉</div><div><b>James Anderson · Meridian Construction</b><p>Email open recorded · Human open not guaranteed</p></div><time>Today, 9:41 AM</time></div>
+    <div class="activity"><div class="eventicon">✉</div><div><b>Robert Williams · Westbridge Group</b><p>Email open recorded</p></div><time>Yesterday, 3:22 PM</time></div>
+    <div class="activity"><div class="eventicon">✓</div><div><b>Emily Carter · Atlas Infrastructure</b><p>Email delivery event received</p></div><time>Yesterday, 11:05 AM</time></div>
+   </div>
+   <div class="notice">Forwarding attribution is not guaranteed. A link opened by another person cannot automatically establish who forwarded the original email.</div>
+  </section>
+  <section id="campaigns" class="page hidden">
+   <div class="heading"><div><h1>Campaigns</h1><div class="sub">Monitor outbound activity and campaign performance.</div></div><button class="btn primary" onclick="alert('Campaign creation requires an authenticated email provider and sending backend.')">＋ New campaign</button></div>
+   <div class="panel"><div class="panelhead"><h3>Q4 Business Development</h3><span class="pill green">Completed · Demo</span></div><div class="cards"><div class="card metric"><div class="metrichead">Recipients</div><strong>320</strong></div><div class="card metric"><div class="metrichead">Delivered</div><strong>307</strong></div><div class="card metric"><div class="metrichead">Clicks</div><strong>42</strong></div><div class="card metric"><div class="metrichead">Replies</div><strong>18</strong></div></div><div class="secondary">Campaign figures are illustrative and do not represent actual sends.</div></div>
+   <div class="panel"><h3>Production requirements</h3><p class="sub">Connect an authorized mailbox, configure sending-domain authentication, add unsubscribe handling, and set up event storage before sending real campaigns.</p></div>
+  </section>
+  <section id="insights" class="page hidden">
+   <div class="heading"><div><h1>Lead insights</h1><div class="sub">Prioritize prospects using transparent qualification signals.</div></div></div>
+   <div class="panel"><h3>Sample lead scoring model</h3><p class="sub">Scores below are illustrative. A production score should be based on sourced, explainable evidence.</p>
+    <div class="funnelrow"><span>Industry fit</span><div class="track"><div class="fill" style="width:90%"></div></div><b>30%</b></div>
+    <div class="funnelrow"><span>Buying signals</span><div class="track"><div class="fill" style="width:80%"></div></div><b>25%</b></div>
+    <div class="funnelrow"><span>Company fit</span><div class="track"><div class="fill" style="width:75%"></div></div><b>25%</b></div>
+    <div class="funnelrow"><span>Engagement</span><div class="track"><div class="fill" style="width:60%"></div></div><b>20%</b></div>
+   </div>
+  </section>
+  <section id="settings" class="page hidden">
+   <div class="heading"><div><h1>Settings</h1><div class="sub">Workspace configuration and integrations.</div></div></div>
+   <div class="panel"><h3>Email integrations</h3><p class="sub">No email provider is currently connected.</p><button class="btn" disabled>Connect Gmail · Backend required</button> <button class="btn" disabled>Connect Microsoft 365 · Backend required</button></div>
+   <div class="panel"><h3>Data and privacy</h3><p class="sub">This static demo stores no personal prospect data and does not transmit information to a server.</p></div>
+  </section>
+ </div>
+</main>
+</div>
+<script>
+function navigate(page){document.querySelectorAll('.page').forEach(p=>p.classList.add('hidden'));document.getElementById(page).classList.remove('hidden');document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===page));document.getElementById('crumb').textContent=({overview:'Overview',prospects:'Prospects',activity:'Engagement activity',campaigns:'Campaigns',insights:'Lead insights',settings:'Settings'})[page];}
+document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>navigate(b.dataset.page)));
+function filterRows(){let q=document.getElementById('search').value.toLowerCase();document.querySelectorAll('#prospectTable tbody tr').forEach(r=>r.style.display=r.innerText.toLowerCase().includes(q)?'':'none')}
+const people={
+'James Anderson':['VP of Operations','Meridian Construction','Phoenix, AZ','96','Engaged','3 link clicks · 4 opens (sample)'],
+'Sarah Mitchell':['Director of Procurement','Summit Development','Denver, CO','91','Replied','1 link click · 2 opens (sample)'],
+'Robert Williams':['Chief Financial Officer','Westbridge Group','Dallas, TX','84','Opened','No tracked clicks · 5 opens (sample)'],
+'Emily Carter':['Project Director','Atlas Infrastructure','Austin, TX','73','Contacted','Delivery recorded (sample)'],
+'Michael Davis':['Managing Director','Pinnacle Partners','Las Vegas, NV','67','New','No activity recorded (sample)']
+};
+function showPerson(name){let p=people[name];document.getElementById('personName').textContent=name;document.getElementById('personInfo').innerHTML='<div class="detailgrid"><div class="detailstat"><span class="secondary">Company</span><strong style="font-size:15px">'+p[1]+'</strong></div><div class="detailstat"><span class="secondary">Lead score</span><strong>'+p[3]+'/100</strong></div><div class="detailstat"><span class="secondary">Status</span><strong style="font-size:15px">'+p[4]+'</strong></div></div><p><b>'+p[0]+'</b> · '+p[2]+'</p><p class="secondary">'+p[5]+'</p><div class="notice">Fictional sample contact. Replace with sourced and permission-appropriate business data before real use.</div>';document.getElementById('personDetail').classList.remove('hidden');document.getElementById('personDetail').scrollIntoView({behavior:'smooth',block:'nearest'})}
+</script>
+</body></html>
